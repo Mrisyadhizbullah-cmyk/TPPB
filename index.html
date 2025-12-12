@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelestarian Budaya Nusantara - Warisan Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk ikon sosial media -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* MODE GELAP/Terang dasar */
+        body {
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.light-mode {
+            background-color: #fff;
+            color: #000;
+        }
+        body.dark-mode {
+            background-color: #121212;
+            color: #f5f5f5;
+        }
+
+        /* Sesuaikan elemen spesifik */
+        .navbar, .footer {
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .light-mode .navbar, .light-mode .footer {
+            background-color: #f8f8f8;
+            color: #000;
+        }
+        .dark-mode .navbar, .dark-mode .footer {
+            background-color: #1e1e1e;
+            color: #f5f5f5;
+        }
+
+        /* Tombol toggle */
+        .theme-toggle, .audio-toggle {
+            cursor: pointer;
+            font-size: 1.2rem;
+            user-select: none;
+            margin-left: 15px;
+        }
+
+        /* Penyesuaian teks pada mode gelap */
+        .dark-mode a {
+            color: #bb86fc;
+        }
+        .light-mode a {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body class="light-mode">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🎭 Ragam Budaya Batik Nusantara</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#warisan">Warisan</a></li>
+                <li><a href="#program">Program</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div style="display:flex; align-items:center;">
+                <div class="theme-toggle" id="themeToggle">🌞</div>
+                <div class="audio-toggle" id="audioToggle">🔊</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Audio Budaya -->
+    <audio id="audioBatik" src="c:\Users\Hafizh Adyasa Hoting\Documents\PROYEK AI KL3\AUDIONUSANTARA.mp3" loop></audio>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-image: url('GAMBARBUDAYA2.webp');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Teknologi, Pengetahuan, dan Pelestarian Batik Nusantara di Era Digital</h2>
+            <p>Menjaga warisan budaya batik nusantara untuk generasi mendatang</p>
+            <button class="btn btn-primary">Pelajari Lebih Lanjut</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="about">
+        <div class="container">
+            <h2>Teknik Pembuatan Batik Nusantara</h2>
+            <p class="section-intro">
+                Batik Nusantara memiliki ragam teknik pembuatan yang telah diwariskan secara turun-temurun. 
+                Setiap teknik memiliki nilai estetika, filosofi, dan proses ilmiah tersendiri dalam pewarnaan serta motif.
+            </p>
+            <div class="about-grid">
+                <!-- Teknik Tulis -->
+                <div class="about-item">
+                    <div class="icon">✍️</div>
+                    <h3>Batik Tulis</h3>
+                    <img src="c:\Users\Hafizh Adyasa Hoting\Documents\PROYEK AI KL3\PEMBUATANBATIKTEKNIKTULIS.jpg" alt="Batik Tulis" style="width:100%; border-radius:8px; margin-top:10px;">
+                    <p>
+                        Batik tulis dibuat dengan menorehkan malam (lilin) menggunakan canting pada kain. 
+                        Proses ini bersifat labor-intensive dan memerlukan keahlian tinggi. Teknik ini menjaga presisi motif 
+                        serta memungkinkan ekspresi artistik yang kompleks. Secara ilmiah, lilin berfungsi sebagai resist 
+                        terhadap pewarna alami atau sintetis yang digunakan pada kain.
+                    </p>
+                </div>
+                <!-- Teknik Cap -->
+                <div class="about-item">
+                    <div class="icon">🔹</div>
+                    <h3>Batik Cap</h3>
+                    <img src="c:\Users\Hafizh Adyasa Hoting\Documents\PROYEK AI KL3\PEMBUATANBATIKTEKNIKCAP.jpg" alt="Batik Cap" style="width:100%; border-radius:8px; margin-top:10px;">
+                    <p>
+                        Batik cap menggunakan cap (stamp) dari tembaga untuk mencetak motif berulang pada kain. 
+                        Metode ini lebih efisien dibanding batik tulis dan digunakan untuk produksi masal. 
+                        Dari perspektif kimia, kain yang dicap lilin memiliki resistensi pewarna yang sama dengan batik tulis, 
+                        tetapi dengan distribusi motif yang lebih konsisten.
+                    </p>
+                </div>
+                <!-- Teknik Lukis -->
+                <div class="about-item">
+                    <div class="icon">🎨</div>
+                    <h3>Batik Lukis</h3>
+                    <img src="c:\Users\Hafizh Adyasa Hoting\Documents\PROYEK AI KL3\PEMBUATANBATIKTEKNIKLUKIS.jpg" alt="Batik Printing Modern" style="width:100%; border-radius:8px; margin-top:10px;">
+                    <p>
+                        Batik lukis merupakan kombinasi seni lukis dan teknik batik. Warna diaplikasikan langsung dengan kuas, 
+                        memungkinkan gradasi dan efek artistik yang realistis. Pendekatan ini menekankan pemahaman ilmiah tentang 
+                        absorpsi kain terhadap pigmen, interaksi antara lilin dan pewarna, serta kestabilan warna.
+                    </p>
+                </div>
+                <!-- Teknik Printing Modern -->
+                <div class="about-item">
+                    <div class="icon">🖥️</div>
+                    <h3>Batik Printing Modern</h3>
+                    <img src="c:\Users\Hafizh Adyasa Hoting\Documents\PROYEK AI KL3\PEMBUATANBATIKTEKNIKMODERNPRINTING.jpeg" alt="Batik Printing Modern" style="width:100%; border-radius:8px; margin-top:10px;">
+                    <p>
+                        Teknik batik printing menggunakan teknologi digital untuk mencetak motif batik pada kain. 
+                        Pendekatan ini menggabungkan ilmu tekstil, kimia pewarna, dan teknologi digital sehingga menghasilkan motif 
+                        akurat dan efisien untuk produksi massal tanpa mengurangi estetika batik tradisional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage Section -->
+    <section id="warisan" class="heritage">
+        <div class="container">
+            <h2>Ragam Batik Nusantara</h2>
+            <div class="heritage-grid">
+                <!-- Batik Cards -->
+                <div class="heritage-card">
+                    <img src="BATIKMEGAMENDUNG.webp" alt="Batik Mega Mendung">
+                    <div class="card-content">
+                        <h3>Batik Mega Mendung</h3>
+                        <p class="short-text">Batik Mega Mendung adalah batik khas Cirebon dengan motif awan berlapis.</p>
+                        <p class="accordion-content">Warnanya dominan biru atau merah dengan gradasi halus. Motif ini dipengaruhi budaya Tiongkok dan memiliki makna ketenangan, kesabaran, serta keluasan pikiran. Batik ini menjadi simbol identitas budaya Cirebon.</p>
+                        <span class="read-more">Baca Selengkapnya →</span>
+                    </div>
+                </div>
+                <div class="heritage-card">
+                    <img src="GAMBARBATIKPARANG.jpg" alt="Batik Parang">
+                    <div class="card-content">
+                        <h3>Batik Parang</h3>
+                        <p class="short-text">Motif klasik berbentuk garis miring bersambung menyerupai ombak.</p>
+                        <p class="accordion-content">Batik Parang berasal dari Keraton Yogyakarta dan Surakarta. Motifnya melambangkan kekuatan, keteguhan, dan semangat pantang menyerah. Garisnya yang tidak terputus mencerminkan kesinambungan hidup dan hubungan manusia dengan alam.</p>
+                        <span class="read-more">Baca Selengkapnya →</span>
+                    </div>
+                </div>
+                <div class="heritage-card">
+                    <img src="GAMBARBATIKAWUNG.jpg" alt="Batik Kawung">
+                    <div class="card-content">
+                        <h3>Batik Kawung</h3>
+                        <p class="short-text">Motif elips khas yang menyerupai buah kawung atau kolang-kaling.</p>
+                        <p class="accordion-content">Batik Kawung merupakan motif kuno yang melambangkan kesucian, keadilan, dan pengendalian diri. Polanya yang simetris mencerminkan keteraturan dan keharmonisan hidup. Dahulu motif ini sering dipakai kalangan bangsawan keraton Jawa.</p>
+                        <span class="read-more">Baca Selengkapnya →</span>
+                    </div>
+                </div>
+                <div class="heritage-card">
+                    <img src="GAMBAR BATIK SOGAN.jpg" alt="Batik Sogan">
+                    <div class="card-content">
+                        <h3>Batik Sogan</h3>
+                        <p class="short-text">Batik tradisional Jawa dengan warna coklat, hitam, dan kuning keemasan.</p>
+                        <p class="accordion-content">Batik Sogan banyak digunakan dalam acara adat Jawa. Motifnya biasanya klasik seperti parang, kawung, dan lereng. Maknanya mencerminkan kesederhanaan, keanggunan, dan kewibawaan. Sering dijumpai pada pakaian resmi keraton.</p>
+                        <span class="read-more">Baca Selengkapnya →</span>
+                    </div>
+                </div>
+                <div class="heritage-card">
+                    <img src="GAMBARBATIKKERATON.webp" alt="Batik Keraton">
+                    <div class="card-content">
+                        <h3>Batik Keraton</h3>
+                        <p class="short-text">Batik bercorak halus dan penuh filosofi dari lingkungan keraton.</p>
+                        <p class="accordion-content">Batik Keraton memiliki motif seperti Parang, Kawung, Sido Mukti, dan Truntum. Motif ini melambangkan keberanian, kebijaksanaan, kesucian, dan keharmonisan. Dahulu hanya boleh dipakai keluarga kerajaan sebagai simbol kebangsawanan.</p>
+                        <span class="read-more">Baca Selengkapnya →</span>
+                    </div>
+                </div>
+                <div class="heritage-card">
+                    <img src="GAMBARBATIKBANDENGLELE.jpg" alt="Batik Bandeng Lele">
+                    <div class="card-content">
+                        <h3>Batik Bandeng Lele</h3>
+                        <p class="short-text">Batik khas Lamongan dengan motif ikan bandeng dan lele yang unik.</p>
+                        <p class="accordion-content">Batik Bandeng Lele melambangkan kemakmuran, identitas daerah, dan dinamika kehidupan masyarakat Lamongan. Biasanya memiliki warna cerah dan pola yang hidup untuk menunjukkan karakter daerah pesisir.</p>
+                        <span class="read-more">Baca Selengkapnya →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section id="program" class="program">
+        <div class="container">
+            <h2>Program Pelestarian Batik Nusantara</h2>
+            <p class="section-intro">Berbagai program yang kami jalankan untuk menjaga budaya Batik Indonesia tetap hidup dan berkembang.</p>
+            <div class="program-grid">
+                <div class="program-card">
+                    <div class="program-number">01</div>
+                    <h3>Pelatihan Generasi Muda</h3>
+                    <p>Program pelatihan membatik untuk generasi muda agar mereka mengenal, menguasai, dan meneruskan teknik serta filosofi Batik Nusantara.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-number">02</div>
+                    <h3>Dokumentasi Digital</h3>
+                    <p>Mendokumentasikan motif, teknik, dan sejarah Batik Nusantara dalam format digital untuk menjaga kelestarian dan memudahkan akses penelitian di masa depan.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-number">03</div>
+                    <h3>Festival Batik</h3>
+                    <p>Menyelenggarakan festival batik, pameran, dan peragaan busana untuk memperkenalkan keindahan dan keragaman Batik Nusantara kepada masyarakat luas.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-number">04</div>
+                    <h3>Riset & Publikasi Batik</h3>
+                    <p>Melakukan riset mendalam tentang motif, teknik pewarnaan, makna filosofis, dan perkembangan Batik Nusantara, serta menerbitkannya dalam bentuk buku, jurnal, atau artikel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics" id="statistik">
+        <div class="container stats-wrapper">
+            <div class="stat-card">
+                <h3 class="stat-number">500+</h3>
+                <p class="stat-label">Warisan Budaya Terdokumentasi</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number">1000+</h3>
+                <p class="stat-label">Generasi Muda Terlatih</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number">34</h3>
+                <p class="stat-label">Provinsi Terjangkau</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number">50+</h3>
+                <p class="stat-label">Mitra Organisasi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p class="section-intro">Mari Bergabung Dengan Gerakan Pelestarian Budaya Batik Indonesia.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>📍 Alamat</h4>
+                        <p>Jalan Selomangleng No. 2<br>Kediri, 611114<br>Indonesia</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📞 Telepon</h4>
+                        <p>087843968840<br>(0878) 4396-8840</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>✉️ Email</h4>
+                        <p>info@budayanusantara.id<br>program@budayanusantara.id</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nama Anda" required>
+                    <input type="email" placeholder="Email Anda" required>
+                    <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Compact Horizontal -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Tentang</h4>
+                    <ul>
+                        <li><a href="#">Visi & Misi</a></li>
+                        <li><a href="#">Sejarah</a></li>
+                        <li><a href="#">Tim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Program</h4>
+                    <ul>
+                        <li><a href="#">Pelatihan</a></li>
+                        <li><a href="#">Dokumentasi</a></li>
+                        <li><a href="#">Festival</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links-horizontal">
+                        <a href="https://wa.me/6281280255799" target="_blank" class="social-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/gelarbatiknusantara" target="_blank" class="social-btn instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/#BatikNusantara" target="_blank" class="social-btn tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+               <p>© 2024 Pelestarian Budaya Nusantara. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Mode Gelap/Terang
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+        const body = document.body;
+        body.classList.toggle('dark-mode');
+        body.classList.toggle('light-mode');
+        themeToggle.textContent = body.classList.contains('dark-mode') ? '🌙' : '🌞';
+    });
+
+    // Audio toggle
+    const audioToggle = document.getElementById('audioToggle');
+    const audioBatik = document.getElementById('audioBatik');
+
+    audioToggle.addEventListener('click', () => {
+        if(audioBatik.paused){
+            audioBatik.play().catch(e => console.log('Audio tidak dapat diputar otomatis:', e));
+            audioToggle.textContent = '🔈';
+        } else {
+            audioBatik.pause();
+            audioToggle.textContent = '🔊';
+        }
+    });
+
+    // Agar audio siap diputar di berbagai browser
+    audioBatik.load();
+
+    // Optional: autoplay di klik pertama body (beberapa browser blok autoplay)
+    document.body.addEventListener('click', function initAudio() {
+        audioBatik.play().catch(e => console.log('Klik untuk memulai audio:', e));
+        document.body.removeEventListener('click', initAudio);
+    });
+
+// Fungsi Baca Selengkapnya dengan slide + fade
+document.querySelectorAll('.heritage-card').forEach(card => {
+    const readMore = card.querySelector('.read-more');
+    const fullText = card.querySelector('.accordion-content');
+
+    // Sembunyikan konten awalnya
+    fullText.style.maxHeight = '0';
+    fullText.style.opacity = '0';
+    fullText.style.overflow = 'hidden';
+    fullText.style.transition = 'max-height 0.5s ease, opacity 0.5s ease';
+
+    readMore.addEventListener('click', () => {
+        if (fullText.style.maxHeight === '0px' || fullText.style.maxHeight === '0') {
+            fullText.style.maxHeight = fullText.scrollHeight + 'px';
+            fullText.style.opacity = '1';
+            readMore.textContent = 'Tutup ←';
+        } else {
+            fullText.style.maxHeight = '0';
+            fullText.style.opacity = '0';
+            readMore.textContent = 'Baca Selengkapnya →';
+        }
+    });
+
+    // Pastikan ukuran tetap rapi jika window di-resize
+    window.addEventListener('resize', () => {
+        if (fullText.style.maxHeight !== '0px' && fullText.style.maxHeight !== '0') {
+            fullText.style.maxHeight = fullText.scrollHeight + 'px';
+        }
+    });
+});
+</script>
+
+</body>
+</html>
